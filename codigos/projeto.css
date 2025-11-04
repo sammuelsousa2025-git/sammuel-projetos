@@ -1,0 +1,478 @@
+*{
+    box-sizing: border-box;
+}
+html{
+    font-size: 16px;
+}
+    body{
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: white;
+        margin: 0%;
+        padding: 0%;
+    }
+    a {
+        text-decoration: none;
+        margin: 3px 12px;
+        color: #333;
+
+    }
+
+.header {
+    padding: 15px 50px;
+    width: 100%;
+}
+.conteiner{
+    display: flex;
+    justify-content: space-between;
+}
+.logo{
+    font-size: 200%;
+    font-weight: 700;
+    color: #333;
+}
+main{
+    display: flex;
+    flex-direction: column;
+}
+.hero{
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding-top: 50px;
+    padding-bottom: 20px;
+}
+.conteinerhero{
+    flex-grow: 1;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding-bottom: 50px;
+    max-width: 1200px;
+}
+.principal{
+    flex: 1;
+    max-width: 50%;
+    margin: 0 0 0 30px;
+}
+.principal h1{
+    font-size: 40px;
+}
+.ola{
+    margin: 20px;
+    color: #38aef7;
+    display: inline-block;
+    background-color: #c2e3f8;
+    border-radius: 30%;
+    }
+.btnacesso{
+    margin: auto;
+    padding:5px 20px;
+    color:white;
+    display: inline-block;
+    background-color: #1489e9;
+    border-radius:0;
+    font-size:x-small;
+}
+.ilustracao{
+    flex: 1;
+    max-width: 50%;
+    display: flex;
+    justify-content: flex-end;
+}
+.ilustracao img{
+    max-width: 100%;
+    width: auto;
+    height: auto;
+    display: block;
+}
+.mais{
+    margin: 0px 0px 50px 0px;
+    color: #38aef7;
+    background-color: #c2e3f8;
+    border-radius: 15px;
+    max-width: 12%;
+    font-size: 0.65rem;
+    padding: 0;
+    text-align:center;
+
+}
+.modulos { 
+    padding: 80px 20px;
+    display: flex;
+    background-color: #faf9f9;
+}
+
+.titulo-modulos {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 50px auto;
+}
+
+.titulo-modulos h2 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.titulo-modulos p {
+    font-size: 0.95rem;
+    margin-bottom: 0;
+}
+
+.titulo-modulos ul {
+    list-style: none; 
+    padding: 0;
+    margin: 50px auto 0 auto;
+    max-width: 1100px;
+    
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.modulos-item {
+    text-align: center; 
+    padding: 15px;
+    height: 100%; 
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.modulos-item strong {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.modulos-item p {
+    color: #888;
+    font-size: 0.85rem;
+    line-height: 1.4;
+    margin-top: 0;
+    display: flex;
+}
+.caixas-plano{
+    display: grid;
+    gap: 10px;
+}
+.planos {
+    padding: 80px 20px;
+    background-color: white;
+}
+
+.planos-titulo {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto 50px auto;
+}
+
+.planos-titulo h3 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.planos-titulo p {
+    font-size: 0.95rem;
+    color: #888;
+    line-height: 1.4;
+}
+
+.caixas-plano {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.cartao-plano {
+    flex: 1;
+    max-width: 300px;
+    
+    background-color: white;
+    padding: 30px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    text-align: center;
+    
+    display: flex;
+    flex-direction: column;
+}
+
+.cartao-plano h3 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.cartao-plano > p {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #38aef7;
+    margin-bottom: 30px;
+}
+
+.cartao-plano ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 30px;
+    flex-grow: 1;
+    text-align: left;
+}
+
+.cartao-plano ul li {
+    padding: 8px 0;
+    font-size: 0.95rem;
+    color: #555;
+}
+
+.cartao-plano .botao button {
+    width: 100%;
+    padding: 12px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: background-color 0.3s, border-color 0.3s;
+    
+    background-color: white;
+    color: #38aef7;
+    border: 1px solid #38aef7;
+}
+.cartao-plano .botao button:hover {
+    background-color: #f0f8ff;
+}
+.caixas-plano .cartao-plano:nth-child(2) .botao button {
+    background-color: #38aef7;
+    color: white;
+    border-color: #38aef7;
+}
+.caixas-plano .cartao-plano:nth-child(2) .botao button:hover {
+    background-color: #1a74c2;
+}
+.caixas-plano .cartao-plano:nth-child(3) > p {
+    color: #38aef7; 
+}
+.preview {
+    background-color: white;
+    padding: 80px 20px;
+    text-align: center;
+    display: block; 
+}
+.atention {
+    max-width: 700px;
+    margin: 0 auto 30px auto;
+}
+.atention h4 {
+    font-size: 1.6rem;
+    font-weight: 600;
+    line-height: 1.4;
+    color: #333;
+}
+.botaoacessar, .botaopreview {
+    display: inline-block;
+    margin: 0 10px;
+}
+.botaoacessar button, .botaopreview button {
+    padding: 12px 30px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: background-color 0.3s, border-color 0.3s, color 0.3s;
+}
+
+.botaoacessar button {
+    background-color: #38aef7;
+    color: white;
+    border: 1px solid #38aef7;
+}
+
+.botaoacessar button:hover {
+    background-color: #1a74c2;
+    border-color: #1a74c2;
+}
+
+.botaopreview button {
+    background-color: white;
+    color: #38aef7;
+    border: 1px solid #38aef7;
+}
+
+.botaopreview button:hover {
+    background-color: #f0f8ff;
+    color: #1a74c2;
+    border-color: #1a74c2;
+}
+.caminho {
+    background-color: white;
+    max-width: 800px;
+    margin: 0 auto;
+    align-items: center;
+    gap: 50px;
+    display: flex;
+}
+
+.caminho img {
+    max-width: 50%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+}
+
+.caminho h4 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.caminho p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #666;
+}
+.time {
+    padding: 80px 20px;
+    background-color: white;
+    text-align: center;
+}
+
+.equipetitulo {
+    max-width: 600px;
+    margin: 0 auto 50px auto;
+}
+
+.equipetitulo strong {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #333;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.equipetitulo p {
+    font-size: 0.95rem;
+    color: #888;
+    line-height: 1.4;
+}
+
+.equipe-cards {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.membro-card {
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+}
+
+.membro-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+.membro-card .info {
+    padding: 20px;
+}
+
+.membro-card strong {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #333;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.membro-card span {
+    font-size: 0.85rem;
+    color: #38aef7;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.membro-card p {
+    font-size: 0.9rem;
+    color: #666;
+    line-height: 1.5;
+}
+
+.membro-principal {
+    flex: 1.5;
+    max-width: 50%;
+    background-color: #3F0071;
+    color: white;
+}
+
+.membro-principal .info strong,
+.membro-principal .info span,
+.membro-principal .info p {
+    color: white;
+}
+
+.membro-card-pequeno {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    flex: 1;
+    max-width: 50%;
+}
+
+.membro-card-pequeno .membro-card {
+    flex-direction: row;
+    align-items: center;
+    text-align: left;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+    background-color: #fcfcfc;
+}
+
+.membro-card-pequeno .membro-card img {
+    max-width: 120px;
+    height: 120px;
+    border-radius: 8px;
+    flex-shrink: 0;
+}
+
+.membro-card-pequeno .membro-card .info {
+    padding: 15px 20px;
+    flex-grow: 1;
+}
+
+footer {
+    background-color: #f7f7f7;
+    padding: 60px 20px;
+    text-align: center;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #666;
+    margin-top: 80px;
+}
+footer b {
+    color: #333;
+}
+
+
+
+
+
+
+
+
